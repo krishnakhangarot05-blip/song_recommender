@@ -1,0 +1,55 @@
+body {
+    background: #121212;
+    font-family: Arial;
+    color: white;
+}
+
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+h1 {
+    color: #1DB954;
+}
+
+input {
+    padding: 12px;
+    width: 250px;
+    border-radius: 20px;
+    border: none;
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 20px;
+    background: #1DB954;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #14833b;
+}
+
+.results {
+    margin-top: 30px;
+}
+
+.card {
+    background: #1e1e1e;
+    margin: 10px auto;
+    padding: 15px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+.song {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.artist {
+    color: #b3b3b3;
+}

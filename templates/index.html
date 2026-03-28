@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spotify Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎧 Spotify Recommender</h1>
+
+        <form method="POST">
+            <input type="text" name="song" placeholder="Enter song name or artist" required>
+            <button type="submit">Recommend</button>
+        </form>
+
+        {% if results %}
+    <div class="results">
+        <h2>Recommended Songs</h2>
+        
+        {% for item in results %}
+            <div class="card">
+                <p class="song">{{ item.song }}</p>
+                <p class="artist">{{ item.artist }}</p>
+            </div>
+        {% endfor %}
+        
+    </div>
+{% endif %}
+    </div>
+
+</body>
+</html>
